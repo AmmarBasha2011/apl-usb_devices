@@ -1,20 +1,20 @@
 {
-  "name": "usb_devices",
-  "package": "usb-devices",
-  "version": "1.0.0",
-  "title": "مكتبة usb_devices — مكتبة usb_devices للغة APL للغة APL",
-  "description": "مكتبة usb_devices للغة APL. كلمات عربية للغة APL تلف حزمة usb_devices.",
-  "entry": "usb_devices_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "usb-devices"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "usb_devices"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-usb_devices"
+ "name": "usb_devices",
+ "package": "usb-devices",
+ "version": "1.0.0",
+ "title": "مكتبة usb_devices للغة APL",
+ "description": "مكتبة usb_devices للغة APL. كلمات عربية للغة APL تلف حزمة usb_devices.",
+ "entry": "usb_devices_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "usb-devices"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "usb_devices"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-usb_devices"
 }
